@@ -1,0 +1,33 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".template.config/template.json" />
+    <File Path="CleanArchitecture.nuspec" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CleanTemplate10.Project.Core/CleanTemplate10.Project.Core.csproj" />
+    <Project Path="src/CleanTemplate10.Project.Infrastructure/CleanTemplate10.Project.Infrastructure.csproj" />
+    <Project Path="src/CleanTemplate10.Project.UseCases/CleanTemplate10.Project.UseCases.csproj" />
+    <Project Path="src/CleanTemplate10.Project.Web/CleanTemplate10.Project.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/_aspire/">
+    <Project Path="src/CleanTemplate10.Project.AspireHost/CleanTemplate10.Project.AspireHost.csproj" />
+    <Project Path="src/CleanTemplate10.Project.ServiceDefaults/CleanTemplate10.Project.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CleanTemplate10.Project.FunctionalTests/CleanTemplate10.Project.FunctionalTests.csproj">
+      <BuildDependency Project="src/CleanTemplate10.Project.Web/CleanTemplate10.Project.Web.csproj" />
+    </Project>
+    <Project Path="tests/CleanTemplate10.Project.IntegrationTests/CleanTemplate10.Project.IntegrationTests.csproj">
+      <BuildDependency Project="src/CleanTemplate10.Project.Infrastructure/CleanTemplate10.Project.Infrastructure.csproj" />
+    </Project>
+    <Project Path="tests/CleanTemplate10.Project.UnitTests/CleanTemplate10.Project.UnitTests.csproj" />
+  </Folder>
+</Solution>
